@@ -432,6 +432,26 @@ section{ position: relative; }
   background-clip: text;
   color: transparent;
 }
+.hero .slogan{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .9em;
+  margin-top: 1em;
+  font-family: var(--f-display);
+  font-size: clamp(1.05rem, 3.4vw, 1.6rem);
+  font-weight: 500;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--chrome-2);
+}
+.hero .slogan::before,
+.hero .slogan::after{
+  content: "";
+  width: clamp(20px, 6vw, 56px); height: 2px;
+  background: linear-gradient(90deg, transparent, var(--blue-bright));
+}
+.hero .slogan::after{ transform: scaleX(-1); }
 .hero .lede{
   margin: 2em auto 0;
   max-width: 52ch;
