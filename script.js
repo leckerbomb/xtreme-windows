@@ -52,17 +52,12 @@ document.addEventListener('DOMContentLoaded', () => {
   /* ---------- forms: post to Formspree so every lead is logged ---------- */
   // Paste the Formspree form URL here (https://formspree.io/f/xxxxxxxx).
   // While it's blank, forms fall back to opening the visitor's email app.
-  const FORM_ENDPOINT = '';
+  const FORM_ENDPOINT = 'https://formspree.io/f/xrpkojrv';
   const DEST_EMAIL = 'Xtreme.windows77@gmail.com';
 
   document.querySelectorAll('form[data-mailto]').forEach(form => {
     const status = form.querySelector('.form-status');
-    const note = form.querySelector('.form-note');
     const submitBtn = form.querySelector('button[type="submit"]');
-
-    if (FORM_ENDPOINT && note) {
-      note.textContent = "We'll follow up by email or phone, usually within one business day. Prefer to talk? Call 780-203-6289.";
-    }
 
     form.addEventListener('submit', async (e) => {
       e.preventDefault();
@@ -76,6 +71,7 @@ document.addEventListener('DOMContentLoaded', () => {
         try {
           const body = new FormData(form);
           body.append('_subject', form.dataset.subject || 'Website enquiry');
+          body.append('_replyto', body.get('Email') || '');
           body.append('Source page', location.pathname.split('/').pop() || 'index.html');
 
           const res = await fetch(FORM_ENDPOINT, {
