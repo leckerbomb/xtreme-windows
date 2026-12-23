@@ -72,7 +72,7 @@ document.addEventListener('DOMContentLoaded', () => {
           const body = new FormData(form);
           body.append('_subject', form.dataset.subject || 'Website enquiry');
           body.append('_replyto', body.get('Email') || '');
-          body.append('Source page', location.pathname.split('/').pop() || 'index.html');
+          body.append('Source page', location.pathname.split('/').pop() || 'home');
 
           const res = await fetch(FORM_ENDPOINT, {
             method: 'POST',
