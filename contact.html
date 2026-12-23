@@ -45,7 +45,7 @@
     <div class="wrap">
       <p class="eyebrow">Free Estimate</p>
       <h1 class="wipe">Get A Free Quote</h1>
-      <p>Tell us about the property and what you need done, and we'll follow up by email or phone. Just have a question? Use the same form, or reach us directly.</p>
+      <p>Tell us about the property and what you need done, and we'll call or text you back. Just have a question? Use the same form, or reach us directly.</p>
     </div>
   </section>
 
@@ -89,15 +89,11 @@
                 <input id="q-name" name="Name" type="text" required autocomplete="name">
               </div>
               <div class="field">
-                <label for="q-email">Email</label>
-                <input id="q-email" name="Email" type="email" required autocomplete="email">
+                <label for="q-phone">Phone</label>
+                <input id="q-phone" name="Phone" type="tel" required autocomplete="tel">
               </div>
             </div>
             <div class="form-row-2">
-              <div class="field">
-                <label for="q-phone">Phone</label>
-                <input id="q-phone" name="Phone" type="tel" autocomplete="tel">
-              </div>
               <div class="field">
                 <label for="q-area">Service Area</label>
                 <select id="q-area" name="Service Area" required>
@@ -105,6 +101,17 @@
                   <option>Edmonton, AB</option>
                   <option>Victoria, BC</option>
                   <option>Other / not sure</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="q-timing">When Do You Need It?</label>
+                <select id="q-timing" name="Timing" required>
+                  <option value="">Select one</option>
+                  <option>As soon as possible</option>
+                  <option>This week</option>
+                  <option>This month</option>
+                  <option>In the next few months</option>
+                  <option>Flexible / just getting a price</option>
                 </select>
               </div>
             </div>
@@ -130,7 +137,7 @@
           </div>
           <button type="submit" class="btn btn-primary" style="margin-top:1.3rem;">Send Request</button>
           <p class="form-status" role="status"></p>
-          <p class="form-note">We'll follow up by email or phone, usually the same day. Prefer to talk? Call <a href="tel:+17802036289" style="color:var(--chrome-2);">780-203-6289</a>.</p>
+          <p class="form-note">We'll call or text you back, usually the same day. Prefer to talk? Call <a href="tel:+17802036289" style="color:var(--chrome-2);">780-203-6289</a>.</p>
         </form>
       </div>
 
