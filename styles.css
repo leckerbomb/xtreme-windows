@@ -145,13 +145,13 @@ button{ font-family: inherit; cursor: pointer; }
   font-weight: 700;
   font-size: 1.28rem;
   letter-spacing: .03em;
-  background: linear-gradient(180deg, var(--chrome-1), var(--chrome-3) 60%, var(--chrome-4));
+  background: linear-gradient(180deg, var(--blue-bright), var(--blue) 65%, var(--blue-deep));
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
 }
 .brand-text .name span{
-  background: linear-gradient(180deg, var(--blue-bright), var(--blue) 65%, var(--blue-deep));
+  background: linear-gradient(180deg, var(--chrome-1), var(--chrome-3) 60%, var(--chrome-4));
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -161,7 +161,7 @@ button{ font-family: inherit; cursor: pointer; }
   font-size: .58rem;
   letter-spacing: .22em;
   text-transform: uppercase;
-  color: var(--gray);
+  color: var(--blue-bright);
   margin-top: 2px;
 }
 @media (max-width: 560px){
