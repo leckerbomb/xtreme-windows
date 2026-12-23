@@ -432,26 +432,6 @@ section{ position: relative; }
   background-clip: text;
   color: transparent;
 }
-.hero .slogan{
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: .9em;
-  margin-top: 1em;
-  font-family: var(--f-display);
-  font-size: clamp(1.05rem, 3.4vw, 1.6rem);
-  font-weight: 500;
-  letter-spacing: .14em;
-  text-transform: uppercase;
-  color: var(--chrome-2);
-}
-.hero .slogan::before,
-.hero .slogan::after{
-  content: "";
-  width: clamp(20px, 6vw, 56px); height: 2px;
-  background: linear-gradient(90deg, transparent, var(--blue-bright));
-}
-.hero .slogan::after{ transform: scaleX(-1); }
 .hero .lede{
   margin: 2em auto 0;
   max-width: 52ch;
@@ -630,6 +610,27 @@ section{ position: relative; }
   -webkit-background-clip: text; background-clip: text; color: transparent;
 }
 .loc-card p{ margin-top: .8em; color: var(--gray); max-width: 40ch; }
+
+/* ============================================================
+   ABOUT
+   ============================================================ */
+.about{ border-bottom: 1px solid var(--line); }
+.about .eyebrow{ display: flex; }
+.about-grid{ display: grid; grid-template-columns: 2fr 3fr; gap: clamp(24px, 5vw, 64px); align-items: center; }
+@media (max-width: 780px){ .about-grid{ grid-template-columns: 1fr; } }
+.about-photo{ aspect-ratio: 4/5; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+.about-photo img{ width: 100%; height: 100%; object-fit: cover; }
+.about h2{ font-size: clamp(1.9rem, 4.4vw, 2.7rem); margin-top: .35em; text-transform: uppercase; }
+.about-copy p{ margin-top: 1.1em; color: var(--chrome-2); font-size: clamp(1.02rem, 1.8vw, 1.15rem); line-height: 1.7; }
+.about-stats{ display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 2.4rem; }
+.about-stats li{ color: var(--gray); font-size: .88rem; }
+.about-stats strong{
+  display: block;
+  font-family: var(--f-display);
+  font-size: clamp(1.8rem, 5vw, 2.6rem);
+  line-height: 1.2;
+  color: var(--blue-bright);
+}
 
 /* ============================================================
    CONTACT block (used on home + contact page)
