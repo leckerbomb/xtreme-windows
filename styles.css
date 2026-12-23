@@ -479,10 +479,10 @@ section{ position: relative; }
    ============================================================ */
 .services-grid{
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: clamp(20px, 3vw, 32px);
 }
-@media (max-width: 760px){
+@media (max-width: 900px){
   .services-grid{ grid-template-columns: 1fr; }
 }
 .service-card{
@@ -621,6 +621,7 @@ section{ position: relative; }
   gap: clamp(24px, 4vw, 40px);
   align-items: start;
 }
+.contact-grid-form{ grid-template-columns: 2fr 3fr; }
 @media (max-width: 760px){ .contact-grid{ grid-template-columns: 1fr; } }
 .contact-card{
   border: 1px solid var(--line);
@@ -724,6 +725,7 @@ section{ position: relative; }
 }
 .detail-copy h3{ font-size: clamp(1.4rem, 2.6vw, 1.9rem); text-transform: uppercase; margin-top: .3em; }
 .detail-copy p{ color: var(--gray); margin-top: .8em; }
+.detail-copy p strong{ color: var(--white); font-weight: 600; }
 
 /* CTA banner */
 .cta-banner{

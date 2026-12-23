@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Contact | Xtreme Window & Gutter Cleaning</title>
-<meta name="description" content="Contact Xtreme Window & Gutter Cleaning — Edmonton, AB and Victoria, BC. Xtreme.windows77@gmail.com / 780-203-6289.">
+<title>Free Quote &amp; Contact | Xtreme Window & Gutter Cleaning</title>
+<meta name="description" content="Get a free quote for window cleaning, gutter cleaning & repair, or moss removal & roof cleaning in Edmonton, AB and Victoria, BC. Xtreme.windows77@gmail.com / 780-203-6289.">
 <link rel="icon" href="assets/logo-mark.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -33,9 +33,8 @@
 <nav class="nav-overlay" aria-label="Main menu">
   <ul class="nav-list">
     <li><a href="index.html">Home <small>Overview</small></a></li>
-    <li><a href="services.html">Services <small>Window &amp; Gutter</small></a></li>
-    <li><a href="contact.html" class="current">Contact <small>Get In Touch</small></a></li>
-    <li><a href="quote.html">Request A Quote <small>Free Estimate</small></a></li>
+    <li><a href="services.html">Services <small>Window, Gutter &amp; Roof</small></a></li>
+    <li><a href="contact.html" class="current">Free Quote &amp; Contact <small>Get In Touch</small></a></li>
   </ul>
   <p class="nav-foot">Edmonton, AB &amp; Victoria, BC &nbsp;·&nbsp; <a href="tel:+17802036289">780-203-6289</a></p>
 </nav>
@@ -44,14 +43,14 @@
 
   <section class="page-hero">
     <div class="wrap">
-      <p class="eyebrow">Get In Touch</p>
-      <h1 class="wipe">Contact Us</h1>
-      <p>Questions about a service, or want a free estimate? Reach out directly or send a message below.</p>
+      <p class="eyebrow">Free Estimate</p>
+      <h1 class="wipe">Get A Free Quote</h1>
+      <p>Tell us about the property and what you need done, and we'll follow up by email or phone. Just have a question? Use the same form, or reach us directly.</p>
     </div>
   </section>
 
   <section class="section-pad">
-    <div class="wrap contact-grid">
+    <div class="wrap contact-grid contact-grid-form">
 
       <div class="contact-card reveal">
         <div class="contact-list">
@@ -77,37 +76,61 @@
             </div>
           </div>
         </div>
-        <hr class="divider" style="margin: 1.8rem 0;">
-        <p style="color:var(--gray); font-size:.92rem;">Looking for pricing? The fastest way to get one is our <a href="quote.html" style="color:var(--blue-bright);">quote request form</a> — tell us about the job and we'll follow up.</p>
       </div>
 
       <div class="contact-card reveal">
-        <h3 style="font-family:var(--f-display); text-transform:uppercase; font-size:1.2rem; margin-bottom:1.2rem;">Send A Message</h3>
-        <form data-mailto data-subject="Website Contact Form">
+        <h3 style="font-family:var(--f-display); text-transform:uppercase; font-size:1.2rem; margin-bottom:1.2rem;">Tell Us What You Need</h3>
+        <form data-mailto data-subject="Website Quote / Contact Request">
           <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px;" aria-hidden="true">
           <div class="form-grid">
             <div class="form-row-2">
               <div class="field">
-                <label for="c-name">Name</label>
-                <input id="c-name" name="Name" type="text" required autocomplete="name">
+                <label for="q-name">Name</label>
+                <input id="q-name" name="Name" type="text" required autocomplete="name">
               </div>
               <div class="field">
-                <label for="c-email">Email</label>
-                <input id="c-email" name="Email" type="email" required autocomplete="email">
+                <label for="q-email">Email</label>
+                <input id="q-email" name="Email" type="email" required autocomplete="email">
+              </div>
+            </div>
+            <div class="form-row-2">
+              <div class="field">
+                <label for="q-phone">Phone</label>
+                <input id="q-phone" name="Phone" type="tel" autocomplete="tel">
+              </div>
+              <div class="field">
+                <label for="q-area">Service Area</label>
+                <select id="q-area" name="Service Area" required>
+                  <option value="">Select one</option>
+                  <option>Edmonton, AB</option>
+                  <option>Victoria, BC</option>
+                  <option>Other / not sure</option>
+                </select>
               </div>
             </div>
             <div class="field">
-              <label for="c-phone">Phone</label>
-              <input id="c-phone" name="Phone" type="tel" autocomplete="tel">
+              <label for="q-service">Service Needed</label>
+              <select id="q-service" name="Service Needed" required>
+                <option value="">Select one</option>
+                <option>Window Cleaning</option>
+                <option>Gutter Cleaning &amp; Repair</option>
+                <option>Moss Removal &amp; Roof Cleaning</option>
+                <option>More than one service</option>
+                <option>Just a question</option>
+              </select>
             </div>
             <div class="field">
-              <label for="c-message">Message</label>
-              <textarea id="c-message" name="Message" required></textarea>
+              <label for="q-address">Property Address</label>
+              <input id="q-address" name="Property Address" type="text" autocomplete="street-address">
+            </div>
+            <div class="field">
+              <label for="q-details">Job Details Or Question</label>
+              <textarea id="q-details" name="Job Details" placeholder="Number of stories, approximate window count, roof access, or anything you want to ask us." required></textarea>
             </div>
           </div>
-          <button type="submit" class="btn btn-primary" style="margin-top:1.3rem;">Send Message</button>
+          <button type="submit" class="btn btn-primary" style="margin-top:1.3rem;">Send Request</button>
           <p class="form-status" role="status"></p>
-          <p class="form-note">This opens your email app with your message pre-filled, addressed to Xtreme.windows77@gmail.com.</p>
+          <p class="form-note">This opens your email app with your request pre-filled, addressed to Xtreme.windows77@gmail.com. Prefer to talk? Call <a href="tel:+17802036289" style="color:var(--chrome-2);">780-203-6289</a>.</p>
         </form>
       </div>
 
