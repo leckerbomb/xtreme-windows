@@ -618,7 +618,8 @@ section{ position: relative; }
 .about .eyebrow{ display: flex; }
 .about-grid{ display: grid; grid-template-columns: 2fr 3fr; gap: clamp(24px, 5vw, 64px); align-items: center; }
 @media (max-width: 780px){ .about-grid{ grid-template-columns: 1fr; } }
-.about-photo{ aspect-ratio: 4/5; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+.about-photo{ position: relative; aspect-ratio: 4/5; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+.about-photo .service-tag{ top: auto; bottom: 14px; background: var(--void); color: var(--chrome-1); }
 .about-photo img{ width: 100%; height: 100%; object-fit: cover; }
 .about h2{ font-size: clamp(1.9rem, 4.4vw, 2.7rem); margin-top: .35em; text-transform: uppercase; }
 .about-copy p{ margin-top: 1.1em; color: var(--chrome-2); font-size: clamp(1.02rem, 1.8vw, 1.15rem); line-height: 1.7; }
